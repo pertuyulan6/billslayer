@@ -1,0 +1,49 @@
+{
+  "idle_ec2": [
+    {
+      "id": "i-aaaaaaaa",
+      "region": "us-east-1",
+      "monthly_cost": 230.0,
+      "avg_cpu": 3.1,
+      "window_days": 14
+    },
+    {
+      "id": "i-bbbbbbbb",
+      "region": "us-east-1",
+      "monthly_cost": 230.0,
+      "avg_cpu": 4.2,
+      "window_days": 14
+    }
+  ],
+  "over_provisioned_rds": [
+    {
+      "id": "analytics",
+      "region": "us-east-1",
+      "monthly_cost": 920.0,
+      "p95_cpu": 28.0,
+      "class": "db.r5.4xlarge"
+    }
+  ],
+  "unattached_ebs": [
+    {
+      "id": "vol-1111",
+      "region": "us-east-1",
+      "monthly_cost": 12.0,
+      "detached_days": 65
+    },
+    {
+      "id": "vol-2222",
+      "region": "us-east-1",
+      "monthly_cost": 8.0,
+      "detached_days": 90
+    }
+  ],
+  "old_snapshots": [
+    {
+      "id": "snap-aaa",
+      "region": "us-east-1",
+      "monthly_cost": 6.0,
+      "age_days": 180
+    }
+  ]
+}
